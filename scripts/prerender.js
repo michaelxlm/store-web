@@ -258,7 +258,7 @@ function renderRoute(site, route, ctx) {
   // WO-192：注入实体快照联想词库（构建期真实词条，搜索联想脚本消费）
   const ssSnapshot = (ctx && ctx.entitySnapshot) || homeSsr.loadSnapshot();
   const searchWords = homeSsr.searchWords(ssSnapshot);
-  const configScript = '  <script>window.AdSlotsConfig={site:\'main-store\',fallbackSrc:\'\'};window.CouponSlotConfig={mainUrl:\'store.fangkelianmeng.com\',moreUrl:\'https://coupon.zangeng.com/\'};window.ImgSlotConfig={mainUrl:\'store.fangkelianmeng.com\',moreUrl:\'https://img.fangkelianmeng.com/\'};window.TrackerConfig={project:\'main-store\',terminal:\'h5\'};window.SearchWords=' +
+  const configScript = '  <script>window.AdSlotsConfig={site:\'store-web\',fallbackSrc:\'\'};window.CouponSlotConfig={mainUrl:\'store.fangkelianmeng.com\',moreUrl:\'https://coupon.zangeng.com/\'};window.ImgSlotConfig={mainUrl:\'store.fangkelianmeng.com\',moreUrl:\'https://img.fangkelianmeng.com/\'};window.TrackerConfig={project:\'store-web\',terminal:\'h5\'};window.SearchWords=' +
     JSON.stringify(searchWords).replace(/</g, '\\u003c') + ';</script>';
 
   const body = [
